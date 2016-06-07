@@ -1,0 +1,62 @@
+We get asked all the time - is someone using #OpenAPS in (location)? This page will help answer your question! We have listed below the cities or general geographies where there is one or more "loopers". 
+
+Loopers, feel free to come in here and add your name if you don't mind being identified/contacted. This would also be a great place to list who is in charge/tends to organize any local meetups. This page will continue to be updated overtime as new loopers join. In addition to this page, asking in [Gitter](https://gitter.im/nightscout/intend-to-bolus) is also a good way to find people in a certain geography. 
+
+## In the United States:
+
+## West Coast-ish:
+* Seattle, WA
+ * Dana Lewis* (* = tends to organize local meetups, feel free to reach out to see when the next one is)
+* San Francisco/Bay area, CA
+* San Diego, CA
+* Sacramento, CA
+* Irvine, CA
+* San Carlos, CA
+* Salt Lake City, UT
+
+## East Coast-ish:
+* Papillion, NE
+* Albany, NY
+* Rochester, NY
+* Boston, MA
+* Easton, PA
+* Pittsburgh, PA
+* Yardley, PA
+* Baltimore, MD
+* Herndon/Alexandria, VA
+
+## In between:
+* Omaha, NE
+* Barrington, IL
+* Northfield, MN
+* Huntsville, AL
+* Oxford, MI
+* Interlochen, MI
+* Clawson, MI
+* Milwaukee, WI
+* Richardson, TX
+* Houston, TX
+
+## Australia:
+* Sydney, Australia
+
+## United Kingdom:
+* London, GB
+* Glasgow, UK
+
+## Germany:
+* Lampertheim, Germany
+* Essen, Germany
+* Berlin, Germany
+* Bremen, Germany
+* Munich, Germany
+
+## Other parts of Europe:
+* Sofia, Bulgaria
+* Stockholm, Sweden
+* Bucharest, Romania
+* Helsinki, Finland
+* Prague, Czech Republic
+
+## South America:
+* Campinas, Brazil
