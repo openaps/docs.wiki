@@ -27,6 +27,8 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Yardley, PA
 * Baltimore, MD
 * Herndon/Alexandria, VA
+* Lancaster, PA
+  * [Andy Probolus] (https://twitter.com/AndyProbolus)
 
 ## In between:
 * Omaha, NE
