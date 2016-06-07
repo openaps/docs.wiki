@@ -21,6 +21,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Rochester, NY
 * Boston, MA
 * Easton, PA
+  * [Eric Luhrs] (https://twitter.com/ericluhrs)
 * Pittsburgh, PA
 * Yardley, PA
 * Baltimore, MD
