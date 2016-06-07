@@ -31,6 +31,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Barrington, IL
 * Northfield, MN
 * Huntsville, AL
+  * [Jarred Yaw](https://twitter.com/jyaw)
 * Peru, IN
 * Oxford, MI
 * Interlochen, MI
