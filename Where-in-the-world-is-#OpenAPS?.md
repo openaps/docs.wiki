@@ -6,7 +6,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 
 ## West Coast-ish:
 * Seattle, WA
- * Dana Lewis* (* = tends to organize local meetups, feel free to reach out to see when the next one is)
+ * [Dana Lewis](http://twitter.com/danamlewis)* (* = tends to organize local meetups, feel free to reach out to see when the next one is)
 * San Francisco/Bay area, CA
 * San Diego, CA
 * Sacramento, CA
