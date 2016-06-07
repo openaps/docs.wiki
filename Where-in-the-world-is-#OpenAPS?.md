@@ -1,4 +1,4 @@
-We get asked all the time - is someone using #OpenAPS in (location)? This page will help answer your question! We have listed below the cities or general geographies where there is one or more "loopers". 
+We get asked all the time - is someone using #OpenAPS in (location)? This page will help answer your question! We have listed below the cities or general geographies where there is one or more "loopers". (Note that this page is for people who have completely closed the loop. If you're in progress, make sure you've PR'ed your name to [this list](https://github.com/openaps/docs/blob/master/docs/docs/walkthrough/phase-0/loops-in-progress.md).) 
 
 Loopers, feel free to come in here and add your name if you don't mind being identified/contacted. This would also be a great place to list who is in charge/tends to organize any local meetups. This page will continue to be updated overtime as new loopers join. In addition to this page, asking in [Gitter](https://gitter.im/nightscout/intend-to-bolus) is also a good way to find people in a certain geography. 
 
