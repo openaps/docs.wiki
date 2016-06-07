@@ -23,6 +23,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Easton, PA
   * [Eric Luhrs] (https://twitter.com/ericluhrs)
 * Pittsburgh, PA
+ * [Andrew Baugh](https://twitter.com/baughaw)
 * Yardley, PA
 * Baltimore, MD
 * Herndon/Alexandria, VA
