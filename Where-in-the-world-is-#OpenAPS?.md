@@ -17,7 +17,6 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Salt Lake City, UT
 
 ## East Coast-ish:
-* Papillion, NE
 * Albany, NY
  * [Val Nicotina] (https://github.com/val-albany)
 * Rochester, NY
@@ -31,9 +30,8 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Baltimore, MD
 * Herndon/Alexandria, VA
 
- 
-
 ## In between:
+* Papillion, NE
 * Omaha, NE
 * Barrington, IL
 * Northfield, MN
