@@ -48,6 +48,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Milwaukee, WI
 * Richardson, TX
 * Houston, TX
+  * [David Cintron](http://davediabet.es)
 * Boulder, CO
   * [Dragan Maksimovic](https://github.com/dm61)
 
