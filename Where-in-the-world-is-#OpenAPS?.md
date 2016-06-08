@@ -27,7 +27,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Yardley, PA
 * Baltimore, MD
 * Herndon/Alexandria, VA
-* Lancaster, PA
+
  
 
 ## In between:
