@@ -20,6 +20,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Papillion, NE
 * Albany, NY
 * Rochester, NY
+ * [Brian Bonner] (https://twitter.com/itsn0tm3)
 * Boston, MA
 * Easton, PA
   * [Eric Luhrs] (https://twitter.com/ericluhrs)
