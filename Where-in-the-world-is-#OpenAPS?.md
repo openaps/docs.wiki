@@ -19,6 +19,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 ## East Coast-ish:
 * Albany, NY
  * [Val Nicotina] (https://github.com/val-albany)
+ * [Sarah and Tim Howard] (https://twitter.com/sarhow)
 * Rochester, NY
  * [Brian Bonner] (https://twitter.com/itsn0tm3)
 * Boston, MA
