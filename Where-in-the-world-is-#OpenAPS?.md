@@ -48,6 +48,9 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 
 ## Australia:
 * Sydney, Australia
+* Brisbane, Australia
+  * [Matt Walker](https://github.com/Walker0/)
+
 
 ## United Kingdom:
 * London, GB
