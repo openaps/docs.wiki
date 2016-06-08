@@ -19,6 +19,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 ## East Coast-ish:
 * Papillion, NE
 * Albany, NY
+ * [Val Nicotina] (https://github.com/val-albany)
 * Rochester, NY
  * [Brian Bonner] (https://twitter.com/itsn0tm3)
 * Boston, MA
