@@ -22,6 +22,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
  * [Sarah and Tim Howard] (https://twitter.com/sarhoward)
 * Rochester, NY
  * [Brian Bonner] (https://twitter.com/itsn0tm3)
+  * [Bill Stackpole](http://twitter.com/billstackpole)
 * Boston, MA
 * Easton, PA
   * [Eric Luhrs] (https://twitter.com/ericluhrs)
