@@ -10,6 +10,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * San Francisco/Bay area, CA
 * San Diego, CA
   * [Jason Calabrese](https://twitter.com/jasoncalabrese)
+  * [Frank Jungman](https://twitter.com/fjungman)
 * Sacramento, CA
 * Irvine, CA
   * [Ali Mazaheri](http://twitter.com/alimazaheri)
