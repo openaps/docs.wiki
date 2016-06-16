@@ -74,7 +74,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 
 ## France:
 * Alsace (68)
-  * [Andrew Warrington](https://github.com/andrew-warrington)
+  * [Andrew Warrington](https://github.com/andrew-warrington) - Running a custom loop based on the OpenAPS toolkit
 
 ## Other parts of Europe:
 * Sofia, Bulgaria
