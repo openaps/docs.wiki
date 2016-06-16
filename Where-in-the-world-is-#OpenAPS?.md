@@ -56,7 +56,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 
 ## Australia:
 * Sydney, Australia
-  * [Jim] "(http://videos.CrushingT1D.com)[@crushingT1D](http://twitter.com/crushingt1d)" [Matheson](http://videos.CrushingT1D.com)
+  * [Jim](http://videos.CrushingT1D.com) "[@crushingT1D](http://twitter.com/crushingt1d)" [Matheson](http://videos.CrushingT1D.com)
 * Brisbane, Australia
   * [Matt Walker](https://github.com/Walker0/)
 
