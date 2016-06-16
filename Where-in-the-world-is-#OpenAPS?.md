@@ -72,6 +72,10 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Bremen, Germany
 * Munich, Germany
 
+## France:
+* Alsace (68)
+  * [Andrew Warrington](https://github.com/andrew-warrington)
+
 ## Other parts of Europe:
 * Sofia, Bulgaria
 * Stockholm, Sweden
