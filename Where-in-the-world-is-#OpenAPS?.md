@@ -54,6 +54,10 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Boulder, CO
   * [Dragan Maksimovic](https://github.com/dm61)
 
+## Canada:
+* Toronto, Ontario
+  * [Andy Pabari](http://twitter.com/NowhereMan_81)
+
 ## Australia:
 * Sydney, Australia
   * [Jim](http://videos.CrushingT1D.com) "[@crushingT1D](http://twitter.com/crushingt1d)" [Matheson](http://videos.CrushingT1D.com)
