@@ -38,6 +38,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Papillion, NE
 * Omaha, NE
 * Barrington, IL
+* Chicago, IL 
 * Northfield, MN
 * Huntsville, AL
   * [Jarred Yaw](https://twitter.com/jyaw)
@@ -48,6 +49,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
   * [Paul Martin](https://github.com/Spazholio/)
 * Clawson, MI
 * Milwaukee, WI
+* Austin, TX
 * Richardson, TX
 * Houston, TX
   * [David Cintron](http://davediabet.es)
@@ -57,6 +59,9 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 ## Canada:
 * Toronto, Ontario
   * [Andy Pabari](http://twitter.com/NowhereMan_81)
+
+## Mexico:
+* Mexico City
 
 ## Australia:
 * Sydney, Australia
