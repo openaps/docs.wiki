@@ -19,7 +19,7 @@ sudo apt-get install bc
 cd
 mkdir cgm-loop
 openaps init cgm-loop
-cd cgm-loop/
+cd cgm-loop
 mkdir monitor
 mkdir nightscout
 openaps vendor add openxshareble
@@ -31,7 +31,7 @@ openaps device add raw process --require "glucose cal maxraw" oref0 raw
 ```
 
 ## Find the mac address for the receiver
-*from a location without only 1 receiver in range`
+*from a location without only 1 receiver in range*
 `openaps use cgm scan`
 
 Look for your `DEXCOMRX` device and find the mac address in the form A1:B2:C3:D4:E5:F6
@@ -73,4 +73,10 @@ openaps alias add monitor-cgm '! bash -c "openaps wait-till-expected && time ope
 Add something like this to your cron with `crontab -e`
 ```
 * * * * * cd /home/edison/cgm-loop && ( ps aux | grep -v grep | grep -q 'openaps monitor-cgm' && echo monitor-cgm already running || openaps monitor-cgm ) 2>& 1 | logger -t openaps-monitor-cgm
+```
+
+## Integrate with your main loop
+```
+cd ~/my-loop # or similar
+openaps report add monitor/glucose.json text oref0 shell copy-fresher /home/edison/cgm-loop/monitor/glucose-raw.json
 ```
