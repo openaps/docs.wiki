@@ -47,6 +47,7 @@ Test that you can get data with:
 `nightscout autoconfigure-device-crud <https://your-host.com> <yourapisecret>`
 
 ## Setup reports and aliases
+```
 openaps report add monitor/cal.json JSON cgm nightscout_calibrations 1
 openaps report add monitor/cal-zoned.json JSON tz rezone monitor/cal.json --date "display_time system_time" --adjust missing
 openaps report add monitor/glucose-oref0.json JSON cgm oref0_glucose --threshold 100 --hours 4.5
