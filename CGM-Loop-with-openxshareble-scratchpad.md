@@ -1,5 +1,7 @@
 # Overview
 
+There are easier ways to use openxshareble, with this loop I'm trying to get the timing and reliability as good as possible.
+
 This CGM Loop is designed to run outside your normal openaps loop, it should be in a different directory next to your main openaps loop.  A cron will be used to have it run continuously even if the pump isn't in range or network isn't available.  In your main loop you'll copy the `monitor/glucose-raw.json` instead of going and getting it again.
 
 ## Get openxshareble installed
@@ -73,6 +75,8 @@ openaps alias add monitor-cgm '! bash -c "openaps wait-till-expected && time ope
 Add something like this to your cron with `crontab -e`
 ```
 * * * * * cd /home/edison/cgm-loop && ( ps aux | grep -v grep | grep -q 'openaps monitor-cgm' && echo monitor-cgm already running || openaps monitor-cgm ) 2>& 1 | logger -t openaps-monitor-cgm
+
+* * * * * killall -g --older-than 7m openaps
 ```
 
 ## Integrate with your main loop
