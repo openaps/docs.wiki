@@ -41,7 +41,12 @@ Look for your `DEXCOMRX` device and find the mac address in the form A1:B2:C3:D4
 
 `openaps use cgm configure --serial <SM12345678> --mac <A1:B2:C3:D4:E5:F6>`
 
-Test that you can get data with:
+## Make sure the time on your Edison is correct and sync Dexcom clock
+`date` # compare to phone
+
+`openaps use cgm UpdateTime --to now`
+
+## Test that you can get data with:
 `openaps use cgm oref0_glucose --threshold 100 --hours 1`
 
 ## Configure Nightscout
@@ -70,6 +75,7 @@ openaps alias add monitor-cgm '! bash -c "openaps wait-till-expected && time ope
 
 ## Test aliases
 `openaps glucose`
+
 `openaps monitor-cgm`
 
 ## Setup cron
