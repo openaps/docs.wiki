@@ -11,7 +11,7 @@ Follow instructions here: https://github.com/TC2013/aps-scripts/blob/master/open
 *later these scripts or something better should be added to oref0*
 ```
 cd
-git clone git@github.com:jasoncalabrese/opendex-tools.git
+git clone https://github.com/jasoncalabrese/opendex-tools.git
 echo export PATH=$PATH:~/opendex-tools >> .profile
 sudo apt-get install bc
 ```
