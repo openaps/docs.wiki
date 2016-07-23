@@ -37,7 +37,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Baltimore, MD
   * [Rachel Sandlain](https://twitter.com/numbrsandlettrs) 
 * Herndon/Alexandria/Arlington, VA
-  * [Hannah Crabtree](https://twitter.com/hannahmcrabtree)
+  * [Hannah Crabtree](https://twitter.com/lollydaggle)
 
 ## In between:
 * Papillion, NE
