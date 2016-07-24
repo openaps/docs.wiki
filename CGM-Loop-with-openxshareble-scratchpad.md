@@ -35,7 +35,7 @@ openaps device add raw process --require "glucose cal maxraw" oref0 raw
 ## Find the mac address for the receiver
 *from a location without only 1 receiver in range*
 
-`openaps use cgm scan`
+`openaps use cgm list_dexcom`
 
 Look for your `DEXCOMRX` device and find the mac address in the form A1:B2:C3:D4:E5:F6
 
