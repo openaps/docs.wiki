@@ -58,7 +58,7 @@ openaps report add monitor/cal.json JSON cgm nightscout_calibrations 1
 openaps report add monitor/cal-zoned.json JSON tz rezone monitor/cal.json --date "display_time system_time" --adjust missing
 openaps report add monitor/glucose-oref0.json JSON cgm oref0_glucose --threshold 100 --hours 4.5
 openaps report add monitor/glucose-zoned.json JSON tz rezone monitor/glucose-oref0.json --date "display_time system_time" --adjust missing
-openaps report add monitor/glucose-raw.json JSON raw shell monitor/glucose-zoned.json monitor/cal.json 150
+openaps report add monitor/glucose-raw.json JSON raw shell monitor/glucose-zoned.json monitor/cal.json 250
 openaps report add nightscout/recent-missing-entries.json JSON ns shell format-recent-type tz entries monitor/glucose-zoned.json
 openaps report add nightscout/uploaded-entries.json JSON ns shell upload entries.json nightscout/recent-missing-entries.json
 openaps report add nightscout/uploaded-cals.json JSON ns shell upload entries.json monitor/cal-zoned.json
@@ -105,7 +105,7 @@ Some new reports and aliases (`openaps reset-glucose-merge` is expected to be ru
 ```
 openaps report add monitor/glucose-oref0-long.json JSON cgm oref0_glucose --threshold 100 --hours 4.5
 openaps report add monitor/glucose-zoned-long.json JSON tz rezone monitor/glucose-oref0-long.json --date "display_time system_time" --adjust missing
-openaps report add monitor/glucose-raw-long.json JSON raw shell monitor/glucose-zoned-long.json monitor/cal.json 150
+openaps report add monitor/glucose-raw-long.json JSON raw shell monitor/glucose-zoned-long.json monitor/cal.json 250
 openaps alias add glucose-long 'report invoke monitor/glucose-oref0-long.json monitor/glucose-zoned-long.json monitor/glucose-raw-long.json'
 openaps alias add reset-glucose-merge '! bash -c "openaps glucose-long && rm -f monitor/glucose-raw-merge.json && cp monitor/glucose-raw-long.json monitor/glucose-raw-merge.json"'
 ```
