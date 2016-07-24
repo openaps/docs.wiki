@@ -112,7 +112,7 @@ openaps alias add reset-glucose-merge '! bash -c "openaps glucose-long && rm -f 
 
 The merge and updated glucose alias
 ```
-openaps device add merge process --require 'short long' 'jq -s ".[0] + .[1]|unique|sort_by(.dateString)|reverse"'
+openaps device add merge process --require 'short long' 'jq -s ".[0] + .[1]|unique|sort_by(.dateString)|reverse|.[0:288]"'
 openaps report add monitor/glucose-raw-merge.json JSON merge shell monitor/glucose-raw.json monitor/glucose-raw-merge.json
 
 openaps alias remove glucose
