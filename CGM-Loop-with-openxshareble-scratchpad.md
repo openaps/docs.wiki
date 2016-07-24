@@ -63,7 +63,7 @@ openaps report add nightscout/recent-missing-entries.json JSON ns shell format-r
 openaps report add nightscout/uploaded-entries.json JSON ns shell upload entries.json nightscout/recent-missing-entries.json
 openaps report add nightscout/uploaded-cals.json JSON ns shell upload entries.json monitor/cal-zoned.json
 
-openaps alias add wait-till-expected '! bash -c "wait-till-expected.sh monitor/glucose-zoned.json 5.7"'
+openaps alias add wait-till-expected '! bash -c "wait-till-expected.sh monitor/glucose-zoned.json 5.1"'
 openaps alias add glucose 'report invoke monitor/glucose-oref0.json monitor/glucose-zoned.json monitor/glucose-raw.json'
 openaps alias add echo-glucose '! bash -c "echo \">>>>RESULTS<<<<\" && json -f monitor/glucose-raw.json -a sgv raw dateString | head -n 3"'
 openaps alias add extras 'report invoke monitor/cal.json monitor/cal-zoned.json nightscout/uploaded-cals.json'
