@@ -97,7 +97,6 @@ openaps report add monitor/glucose.json text oref0 shell copy-fresher /home/edis
 
 Only fetch 30 minutes, instead of the 4.5 hours above
 ```
-openaps report remove monitor/glucose-oref0.json
 openaps report add monitor/glucose-oref0.json JSON cgm oref0_glucose --threshold 100 --minutes 30
 ```
 
@@ -119,16 +118,13 @@ openaps alias add reset-glucose-merge '! bash -c "openaps glucose-long && rm -f 
 
 Updated aliases
 ```
-openaps alias remove glucose
 openaps alias add glucose 'report invoke monitor/glucose-oref0.json monitor/glucose-zoned.json monitor/glucose-zoned-merge.json monitor/glucose-raw-merge.json'
 
-openaps alias remove echo-glucose
 openaps alias add echo-glucose '! bash -c "echo \">>>>RESULTS<<<<\" && json -f monitor/glucose-raw-merge.json -a sgv raw dateString | head -n 3"'
 ```
 
 Updated reports
 ```
-openaps report remove nightscout/recent-missing-entries.json
 openaps report add nightscout/recent-missing-entries.json JSON ns shell format-recent-type tz entries monitor/glucose-zoned-merge.json
 ```
 
