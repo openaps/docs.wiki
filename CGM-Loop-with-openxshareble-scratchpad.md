@@ -129,3 +129,17 @@ openaps report add nightscout/recent-missing-entries.json JSON ns shell format-r
 ```
 
 ***Don't forget to update your main loop to use `glucose-raw-merge.json` instead of `glucose-raw.json`***
+
+## Optimizing loop upload speed by uploaded first, before gap sync
+
+```
+openaps device add first process --require 'file' 'jq .[0]'
+openaps report add monitor/glucose-zoned-first.json JSON first shell monitor/glucose-zoned-merge.json
+openaps report add nightscout/uploaded-first.json JSON ns shell upload entries.json monitor/glucose-zoned-first.json
+openaps alias add upload-first 'report invoke monitor/glucose-zoned-first.json nightscout/uploaded-first.json'
+
+openaps alias add maybe-upload '! bash -c "if (is-fresh.sh monitor/glucose-zoned.json 4); then openaps upload; else echo \"Glucose isnt fresh, not doing full upload\"; fi"'
+
+openaps alias add monitor-cgm '! bash -c "openaps wait-till-expected && time openaps glucose && openaps echo-glucose && (openaps upload-first || echo upload first failed) && (openaps maybe-upload || echo cgm upload failed) && (openaps maybe-extras || echo cgm extras failed)"'
+
+```
