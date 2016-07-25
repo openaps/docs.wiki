@@ -101,22 +101,35 @@ openaps report remove monitor/glucose-oref0.json
 openaps report add monitor/glucose-oref0.json JSON cgm oref0_glucose --threshold 100 --minutes 30
 ```
 
-Some new reports and aliases (`openaps reset-glucose-merge` is expected to be run manually from time-to-time)
+The merge device
+```
+openaps device add merge process --require 'short long' 'jq -s ".[0] + .[1]|unique|sort_by(.dateString)|reverse|.[0:288]"'
+```
+
+Some new reports and aliases (`openaps reset-glucose-merge` is expected to be run manually if needed)
 ```
 openaps report add monitor/glucose-oref0-long.json JSON cgm oref0_glucose --threshold 100 --hours 4.5
 openaps report add monitor/glucose-zoned-long.json JSON tz rezone monitor/glucose-oref0-long.json --date "display_time system_time" --adjust missing
-openaps report add monitor/glucose-raw-long.json JSON raw shell monitor/glucose-zoned-long.json monitor/cal.json 250
-openaps alias add glucose-long 'report invoke monitor/glucose-oref0-long.json monitor/glucose-zoned-long.json monitor/glucose-raw-long.json'
-openaps alias add reset-glucose-merge '! bash -c "openaps glucose-long && rm -f monitor/glucose-raw-merge.json && cp monitor/glucose-raw-long.json monitor/glucose-raw-merge.json"'
+openaps report add monitor/glucose-zoned-merge.json JSON merge shell monitor/glucose-zoned.json monitor/glucose-zoned-merge.json
+openaps report add monitor/glucose-raw-merge.json JSON raw shell monitor/glucose-zoned-merge.json monitor/cal.json 250
+
+openaps alias add glucose-long 'report invoke monitor/glucose-oref0-long.json monitor/glucose-zoned-long.json'
+openaps alias add reset-glucose-merge '! bash -c "openaps glucose-long && rm -f monitor/glucose-zoned-merge.json && cp monitor/glucose-zoned-long.json monitor/glucose-zoned-merge.json && openaps report invoke monitor/glucose-raw-merge.json"'
 ```
 
-The merge and updated glucose alias
+Updated aliases
 ```
-openaps device add merge process --require 'short long' 'jq -s ".[0] + .[1]|unique|sort_by(.dateString)|reverse|.[0:288]"'
-openaps report add monitor/glucose-raw-merge.json JSON merge shell monitor/glucose-raw.json monitor/glucose-raw-merge.json
-
 openaps alias remove glucose
-openaps alias add glucose 'report invoke monitor/glucose-oref0.json monitor/glucose-zoned.json monitor/glucose-raw.json monitor/glucose-raw-merge.json'
+openaps alias add glucose 'report invoke monitor/glucose-oref0.json monitor/glucose-zoned.json monitor/glucose-zoned-merge.json monitor/glucose-raw-merge.json'
+
+openaps alias remove echo-glucose
+openaps alias add echo-glucose '! bash -c "echo \">>>>RESULTS<<<<\" && json -f monitor/glucose-raw-merge.json -a sgv raw dateString | head -n 3"'
+```
+
+Updated reports
+```
+openaps report remove nightscout/recent-missing-entries.json
+openaps report add nightscout/recent-missing-entries.json JSON ns shell format-recent-type tz entries monitor/glucose-zoned-merge.json
 ```
 
 ***Don't forget to update your main loop to use `glucose-raw-merge.json` instead of `glucose-raw.json`***
