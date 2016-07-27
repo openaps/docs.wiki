@@ -13,7 +13,7 @@ Follow instructions here: https://github.com/TC2013/aps-scripts/blob/master/open
 cd
 git clone https://github.com/jasoncalabrese/opendex-tools.git
 echo export PATH=$PATH:~/opendex-tools >> .profile
-sudo apt-get install bc
+sudo apt-get install bc jq
 ```
 
 ## Create CGM Loop and add devices
