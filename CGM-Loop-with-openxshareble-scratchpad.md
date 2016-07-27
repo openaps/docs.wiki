@@ -55,9 +55,9 @@ Look for your `DEXCOMRX` device and find the mac address in the form A1:B2:C3:D4
 ## Setup reports and aliases
 ```
 openaps report add monitor/cal.json JSON cgm nightscout_calibrations 1
-openaps report add monitor/cal-zoned.json JSON tz rezone monitor/cal.json --date "display_time system_time" --adjust missing
+openaps report add monitor/cal-zoned.json JSON tz rezone monitor/cal.json --date "display_time system_time dateString" --adjust missing
 openaps report add monitor/glucose-oref0.json JSON cgm oref0_glucose --threshold 100 --hours 4.5
-openaps report add monitor/glucose-zoned.json JSON tz rezone monitor/glucose-oref0.json --date "display_time system_time" --adjust missing
+openaps report add monitor/glucose-zoned.json JSON tz rezone monitor/glucose-oref0.json --date "display_time system_time dateString" --adjust missing
 openaps report add monitor/glucose-raw.json JSON raw shell monitor/glucose-zoned.json monitor/cal.json 250
 openaps report add nightscout/recent-missing-entries.json JSON ns shell format-recent-type tz entries monitor/glucose-zoned.json
 openaps report add nightscout/uploaded-entries.json JSON ns shell upload entries.json nightscout/recent-missing-entries.json
@@ -109,7 +109,7 @@ openaps device add merge process --require 'short long' 'jq -s ".[0] + .[1]|uniq
 Some new reports and aliases (`openaps reset-glucose-merge` is expected to be run manually if needed)
 ```
 openaps report add monitor/glucose-oref0-long.json JSON cgm oref0_glucose --threshold 100 --hours 4.5
-openaps report add monitor/glucose-zoned-long.json JSON tz rezone monitor/glucose-oref0-long.json --date "display_time system_time" --adjust missing
+openaps report add monitor/glucose-zoned-long.json JSON tz rezone monitor/glucose-oref0-long.json --date "display_time system_time dateString" --adjust missing
 openaps report add monitor/glucose-zoned-merge.json JSON merge shell monitor/glucose-zoned.json monitor/glucose-zoned-merge.json
 openaps report add monitor/glucose-raw-merge.json JSON raw shell monitor/glucose-zoned-merge.json monitor/cal.json 250
 
