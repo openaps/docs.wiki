@@ -67,7 +67,7 @@ openaps alias add wait-till-expected '! bash -c "wait-till-expected.sh monitor/g
 openaps alias add glucose 'report invoke monitor/glucose-oref0.json monitor/glucose-zoned.json monitor/glucose-raw.json'
 openaps alias add echo-glucose '! bash -c "echo \">>>>RESULTS<<<<\" && json -f monitor/glucose-raw.json -a sgv raw dateString | head -n 3"'
 openaps alias add extras 'report invoke monitor/cal.json monitor/cal-zoned.json nightscout/uploaded-cals.json'
-openaps alias add maybe-extras '! bash -c "if (is-fresh.sh monitor/glucose-zoned.json 2.5); then openaps extras; else echo \"Glucose isnt fresh, not pulling extra data\"; fi"'
+openaps alias add maybe-extras '! bash -c "if (is-fresh.sh monitor/glucose-zoned.json 3); then openaps extras; else echo \"Glucose isnt fresh, not pulling extra data\"; fi"'
 openaps alias add upload 'report invoke nightscout/recent-missing-entries.json nightscout/uploaded-entries.json'
 openaps alias add push-cgm '! bash -c "(git push && echo pushed to github) || echo unable to push to github"'
 openaps alias add monitor-cgm '! bash -c "openaps wait-till-expected && time openaps glucose && openaps echo-glucose && (openaps upload || echo cgm upload failed) && (openaps maybe-extras || echo cgm extras failed)"'
