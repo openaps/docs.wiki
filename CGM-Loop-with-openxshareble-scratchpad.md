@@ -97,6 +97,7 @@ openaps report add monitor/glucose.json text oref0 shell copy-fresher /home/edis
 
 Only fetch 30 minutes, instead of the 4.5 hours above
 ```
+cd /home/edison/cgm-loop
 openaps report add monitor/glucose-oref0.json JSON cgm oref0_glucose --threshold 100 --minutes 30
 ```
 
