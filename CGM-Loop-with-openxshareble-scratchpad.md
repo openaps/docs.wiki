@@ -135,7 +135,7 @@ openaps report add nightscout/recent-missing-entries.json JSON ns shell format-r
 
 New upload first device, reports, and alias
 ```
-openaps device add first process --require 'file' 'jq .[0]'
+openaps device add first process --require 'file' 'jq .[0:2]'
 openaps report add monitor/glucose-zoned-first.json JSON first shell monitor/glucose-zoned-merge.json
 openaps report add nightscout/uploaded-first.json JSON ns shell upload entries.json monitor/glucose-zoned-first.json
 openaps alias add upload-first 'report invoke monitor/glucose-zoned-first.json nightscout/uploaded-first.json'
