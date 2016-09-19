@@ -9,6 +9,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
  * [Dana Lewis](http://twitter.com/danamlewis)* (* = tends to organize local meetups, feel free to reach out to see when the next one is)
 * San Francisco/Bay area, CA
   * [Paul Forgione](https://twitter.com/PaulForgione)
+  * [Mitchell Slep](https://github.com/moomoobloo)
 * San Diego, CA
   * [Jason Calabrese](https://twitter.com/jasoncalabrese)
   * [Frank Jungman](https://twitter.com/fjungman)
