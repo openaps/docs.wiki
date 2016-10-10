@@ -92,6 +92,10 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Alsace (68)
   * [Andrew Warrington](https://github.com/andrew-warrington) - Running a custom loop based on the OpenAPS toolkit
 
+## Italy:
+* Milan, Italy
+  * [Hichame Yessou](https://github.com/hichameyessou) 
+
 ## Other parts of Europe:
 * Sofia, Bulgaria
 * Stockholm, Sweden
