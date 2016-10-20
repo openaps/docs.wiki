@@ -55,6 +55,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Interlochen, MI
   * [Paul Martin](https://github.com/Spazholio/)
 * Clawson, MI
+  * [John Benjamin](https://github.com/Bender1061/)
 * Milwaukee, WI
 * Austin, TX
 * Richardson, TX
