@@ -88,6 +88,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Berlin, Germany
 * Bremen, Germany
 * Munich, Germany
+* Wiesbaden, Germany
 
 ## France:
 * Alsace (68)
