@@ -64,6 +64,8 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
   * [David Cintron](http://davediabet.es)
 * Boulder, CO
   * [Dragan Maksimovic](https://github.com/dm61)
+* Des Moines, IA
+  * [Jason Wittmer](https://twitter.com/jbwittmer)
 
 ## Canada:
 * Toronto, Ontario
