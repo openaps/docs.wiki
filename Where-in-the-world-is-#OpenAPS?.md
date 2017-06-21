@@ -68,6 +68,8 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
   * [Dragan Maksimovic](https://github.com/dm61)
 * Des Moines, IA
   * [Jason Wittmer](https://twitter.com/jbwittmer)
+* Edmond, OK
+  * [Clayton McCook] (https://twitter.com/docmccookokc.com)* (9 year old daughter Lily looping since 10/16)
 
 ## Canada:
 * Toronto, Ontario
