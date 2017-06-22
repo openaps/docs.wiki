@@ -6,7 +6,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 
 ## West Coast-ish:
 * Seattle, WA
- * [Dana Lewis](http://twitter.com/danamlewis)* (* = tends to organize local meetups, feel free to reach out to see when the next one is)
+  * [Dana Lewis](http://twitter.com/danamlewis)* (* = tends to organize local meetups, feel free to reach out to see when the next one is)
 * San Francisco/Bay area, CA
   * [Paul Forgione](https://twitter.com/PaulForgione)
   * [Mitchell Slep](https://github.com/moomoobloo)
@@ -71,6 +71,8 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
   * [Jason Wittmer](https://twitter.com/jbwittmer)
 * Edmond, OK
   * [Clayton McCook](https://twitter.com/DocMcCookOKC)* (9 year old daughter Lily looping since 10/16)
+* Grangeville, ID
+  * [Greg Uhlenkott](https://twitter.com/gregtcm)
 
 ## Canada:
 * Toronto, Ontario
