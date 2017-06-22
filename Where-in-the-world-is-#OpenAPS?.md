@@ -31,6 +31,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
  * [Brian Bonner] (https://twitter.com/itsn0tm3)
   * [Bill Stackpole](http://twitter.com/billstackpole)
 * Boston, MA
+  * [Pam Shwartz] (https://twitter.com/PopcornPam?lang=en)
 * Easton, PA
   * [Eric Luhrs] (https://twitter.com/ericluhrs)
 * Pittsburgh, PA
