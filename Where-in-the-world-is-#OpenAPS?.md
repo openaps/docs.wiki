@@ -19,7 +19,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Los Angeles, CA
   * [Kim St. Dennis](https://twitter.com/kstdennis)
 * San Carlos, CA
-
+* Grass Valley, CA
 
 * Salt Lake City, UT
 
