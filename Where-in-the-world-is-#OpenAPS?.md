@@ -25,10 +25,10 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 
 ## East Coast-ish:
 * Albany, NY
- * [Val Nicotina] (https://github.com/val-albany)
- * [Sarah and Tim Howard] (https://twitter.com/sarhoward)
+  * [Val Nicotina] (https://github.com/val-albany)
+  * [Sarah and Tim Howard] (https://twitter.com/sarhoward)
 * Rochester, NY
- * [Brian Bonner] (https://twitter.com/itsn0tm3)
+  * [Brian Bonner] (https://twitter.com/itsn0tm3)
   * [Bill Stackpole](http://twitter.com/billstackpole)
 * Boston, MA
   * [Pam Shwartz] (https://twitter.com/PopcornPam?lang=en)
@@ -37,7 +37,7 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Easton, PA
   * [Eric Luhrs] (https://twitter.com/ericluhrs)
 * Pittsburgh, PA
- * [Andrew Baugh](https://twitter.com/baughaw)
+  * [Andrew Baugh](https://twitter.com/baughaw)
 * Yardley, PA
 * Baltimore, MD
   * [Rachel Sandlain](https://twitter.com/numbrsandlettrs) 
@@ -50,6 +50,8 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 * Omaha, NE
 * Barrington, IL
 * Chicago, IL 
+* Chaska, MN
+  * Chris Lodermeier
 * Northfield, MN
 * Huntsville, AL
   * [Jarred Yaw](https://twitter.com/jyaw)
