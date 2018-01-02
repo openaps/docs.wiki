@@ -81,6 +81,8 @@ Loopers, feel free to come in here and add your name if you don't mind being ide
 ## Canada:
 * Toronto, Ontario
   * [Andy Pabari](http://twitter.com/NowhereMan_81)
+* Kensington, PEI
+  * [Steve Lund](http://github.com/902Lund)
 
 ## Mexico:
 * Mexico City
